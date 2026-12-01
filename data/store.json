@@ -17,10 +17,10 @@
    "collections": [],
    "id": "wptube",
    "name": "WpTube",
-   "img": "images/wptube.jpg",
+   "img": "images/wptube-72896.jpg",
    "desc": {
-    "en": "A video app recreated in the Windows Phone style for Android.",
     "it": "Un’app per guardare video, ricreata nello stile di Windows Phone per Android.",
+    "en": "A video app recreated in the Windows Phone style for Android.",
     "es": "Una app de vídeo recreada con el estilo de Windows Phone para Android.",
     "fr": "Une appli vidéo recréée dans le style Windows Phone pour Android.",
     "de": "Eine Video-App, im Windows-Phone-Stil für Android nachgebaut."
@@ -42,10 +42,10 @@
    "collections": [],
    "id": "wptranslator",
    "name": "WpTranslator",
-   "img": "images/wptranslator.jpg",
+   "img": "images/wptranslator-92734.jpg",
    "desc": {
-    "en": "A translator app recreated in the Windows Phone style for Android.",
     "it": "Un’app di traduzione, ricreata nello stile di Windows Phone per Android.",
+    "en": "A translator app recreated in the Windows Phone style for Android.",
     "es": "Una app de traducción recreada con el estilo de Windows Phone para Android.",
     "fr": "Une appli de traduction recréée dans le style Windows Phone pour Android.",
     "de": "Eine Übersetzer-App, im Windows-Phone-Stil für Android nachgebaut."
