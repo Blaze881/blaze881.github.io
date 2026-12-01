@@ -51,7 +51,7 @@ document.addEventListener('submit',async e=>{const f=e.target.closest('.rf');if(
  try{const r=await sb('reviews',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({app_id:id,author:(fd.get('author')||'').trim()||t('anon'),rating:rt,body,lang})});if(!r.ok)throw 0;
   localStorage.setItem('rv_'+id,'1');localStorage.setItem('rv_last',Date.now());f.outerHTML=`<p class="msg">${t('rThanks')}</p>`}catch{btn.disabled=false;m.textContent=t('rErr')}});
 let tt;function toast(s){const e=$('#toast');e.textContent=s;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2800)}
-function chrome(){document.documentElement.lang=lang;$('#q').placeholder=t('searchPh');$('#q').setAttribute('aria-label',t('searchPh'));$('#sb').setAttribute('aria-label',t('search'));$('#foot').textContent=t('footer');$('#adm').textContent=t('admin');$('#lang').setAttribute('aria-label',t('lang'))}
+function chrome(){document.documentElement.lang=lang;$('#q').placeholder=t('searchPh');$('#q').setAttribute('aria-label',t('searchPh'));$('#sb').setAttribute('aria-label',t('search'));$('#foot').textContent=t('footer');$('#lang').setAttribute('aria-label',t('lang'))}
 $('#lang').innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
 $('#lang').onchange=e=>{lang=e.target.value;localStorage.setItem('lang',lang);chrome();route()};
 $('#sf').onsubmit=e=>{e.preventDefault();const q=$('#q').value.trim();if(q)location.hash='#/search/'+encodeURIComponent(q)};
