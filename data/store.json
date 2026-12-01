@@ -1,0 +1,122 @@
+{
+ "currency": "$",
+ "apps": [
+  {
+   "cat": "app",
+   "price": 0,
+   "rating": 0,
+   "reviews": 0,
+   "spotlight": false,
+   "publisher": "",
+   "size": "",
+   "updated": "",
+   "version": "",
+   "apk": "",
+   "screens": [],
+   "reviewsList": [],
+   "collections": [],
+   "id": "wptube",
+   "name": "WpTube",
+   "img": "images/wptube.jpg",
+   "desc": {
+    "en": "A video app recreated in the Windows Phone style for Android.",
+    "it": "Un’app per guardare video, ricreata nello stile di Windows Phone per Android.",
+    "es": "Una app de vídeo recreada con el estilo de Windows Phone para Android.",
+    "fr": "Une appli vidéo recréée dans le style Windows Phone pour Android.",
+    "de": "Eine Video-App, im Windows-Phone-Stil für Android nachgebaut."
+   }
+  },
+  {
+   "cat": "app",
+   "price": 0,
+   "rating": 0,
+   "reviews": 0,
+   "spotlight": false,
+   "publisher": "",
+   "size": "",
+   "updated": "",
+   "version": "",
+   "apk": "",
+   "screens": [],
+   "reviewsList": [],
+   "collections": [],
+   "id": "wptranslator",
+   "name": "WpTranslator",
+   "img": "images/wptranslator.jpg",
+   "desc": {
+    "en": "A translator app recreated in the Windows Phone style for Android.",
+    "it": "Un’app di traduzione, ricreata nello stile di Windows Phone per Android.",
+    "es": "Una app de traducción recreada con el estilo de Windows Phone para Android.",
+    "fr": "Une appli de traduction recréée dans le style Windows Phone pour Android.",
+    "de": "Eine Übersetzer-App, im Windows-Phone-Stil für Android nachgebaut."
+   }
+  }
+ ],
+ "collections": [
+  {
+   "id": "more-to-explore",
+   "title": {
+    "en": "More to Explore",
+    "it": "Altro da scoprire"
+   },
+   "desc": {
+    "en": "These apps are hot! Check out this collection of must-have apps and games that are hits with the Windows Phone community.",
+    "it": "Queste app sono un successo! Scopri la raccolta di app e giochi imperdibili amati dalla community di Windows Phone."
+   },
+   "img": "images/col-more-to-explore.jpg"
+  },
+  {
+   "id": "cute-animal-games",
+   "title": {
+    "en": "Cute Animal Games",
+    "it": "Giochi con animali carini"
+   },
+   "desc": {
+    "en": "These cute and fluffy animals are ready for adventure! Enjoy this collection of the most adorable and thrilling games out there."
+   },
+   "img": "images/col-cute-animal-games.jpg"
+  },
+  {
+   "id": "lock-screens",
+   "title": {
+    "en": "Lock Screens",
+    "it": "Schermate di blocco"
+   },
+   "desc": {},
+   "img": "images/col-lock-screens.jpg"
+  }
+ ],
+ "promos": [
+  {
+   "title": {
+    "en": "So much to choose from",
+    "it": "Tanta scelta"
+   },
+   "text": {
+    "en": "Explore the right Windows Phone for you.",
+    "it": "Scopri il Windows Phone giusto per te."
+   },
+   "img": "images/promo-1.jpg"
+  },
+  {
+   "title": {
+    "en": "Ringtones",
+    "it": "Suonerie"
+   },
+   "text": {
+    "en": "Personalize your Windows Phone with custom ringtones.",
+    "it": "Personalizza il tuo telefono con suonerie su misura."
+   },
+   "img": "images/promo-2.jpg"
+  },
+  {
+   "title": {
+    "en": "Take it for a test drive"
+   },
+   "text": {
+    "en": "See Windows Phone in action and find out how great it really is."
+   },
+   "img": "images/promo-3.jpg"
+  }
+ ]
+}
